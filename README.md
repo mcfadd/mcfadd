@@ -11,7 +11,7 @@ I'm a platform engineer. I build the things development teams ship on: shared pi
 ## Tools I work with
 
 - **Platform and CI/CD:** Azure DevOps, GitHub Actions, Jenkins
-- **Cloud and infrastructure:** Azure, AWS, Terraform, Kubernetes, Helm, Docker, Ansible, Packer
+- **Cloud and infrastructure:** Azure, AWS, Kubernetes (AKS, EKS), Helm, Terraform, Docker, Ansible, Packer
 - **AI tooling:** Claude Code, GitHub Copilot agents, Model Context Protocol (MCP)
 - **Languages:** Python, PowerShell, Bash, C#/.NET, JavaScript
 
